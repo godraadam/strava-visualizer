@@ -5,3 +5,4 @@ node_modules
 .env
 /public/*.webp
 !public/favicon.webp
+.DS_STORE
